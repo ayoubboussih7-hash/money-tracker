@@ -32,13 +32,13 @@ VALUES
 INSERT INTO transactions (amount , type , description , transaction_date , category_id)
 VALUES
 (150.00, 'expense', 'Achat des courses', '2026-12-15', 1),
-( 50.00 , 'expense' , 'Achat du pain' , '2026-12-14',1),
+(50.00 , 'expense' , 'Achat du pain' , '2026-12-14',1),
 (200.00 , 'expense' , 'Courses alimentaires' , '2026-12-10',1),
 (80.00 , 'expense' , 'Achat des fruits' , '2026-12-08',1),
 (120.00 , 'expense' , 'Supermarché' , '2026-12-05',1),
 
 (30.00 , 'expense' , 'Taxi' , '2026-12-14',3),
-(100.00 , 'expense' , 'Transport mensuel' , '2026-12-10',3),
+(100.00 , 'expense' , 'Transport mensuel','2026-12-10',3),
 (20.00 , 'expense' , 'Bus' , '2026-12-08',3),
 (60.00 , 'expense' , 'Carburant' , '2026-12-05',3),
 (40.00 , 'expense' , 'Taxi' , '2026-12-02',3),
