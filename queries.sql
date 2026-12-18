@@ -84,7 +84,7 @@ SELECT transactions.id
   , transactions.description 
   , transactions.transaction_date 
   , transactions.type,
-  categories.name FROM transactions JOIN categories
+  categories.name FROM transactions INNER JOIN categories
   ON transactions.category_id = categories.id;
 
 

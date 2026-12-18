@@ -14,10 +14,9 @@ CREATE TABLE transactions(
     type VARCHAR(10) NOT NULL CHECK (Type IN ('income', 'expense')),
     transaction_date DATE NOT NULL ,
     category_id INT NOT NULL ,
-    FOREIGN KEY (category_id) REFERENCES categories(id)
-)
+    FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE RESTRICT
+);
 
-DESCRIBE transactions;
 
 INSERT INTO categories (name, description)
 VALUES
@@ -71,4 +70,5 @@ VALUES
 
 
 
-SELECT * FROM categories
+SELECT * FROM categories;
+SELECT * FROM transactions;
